@@ -25,7 +25,7 @@ Model yang dibandingkan: **SVM**, **KNN**, dan **Artificial Neural Network (ANN)
 ## 📸 Tampilan Aplikasi
 
 <!-- Upload screenshot ke repo (misal folder docs/), lalu ganti nama file di bawah -->
-![Tampilan aplikasi](docs/screenshot.png)
+![Tampilan aplikasi](docs/screenshot.jpeg)
 
 ## 📊 Dataset
 
